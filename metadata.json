@@ -1,0 +1,6 @@
+{
+  "name": "Chasis Low-Code Supabase",
+  "description": "Consola 'Builder' y motor dinámico para definir módulos de negocio con campos, relaciones y fórmulas, con generación instantánea de SQL/RLS para Supabase.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
